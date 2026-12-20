@@ -310,5 +310,125 @@ Today I learned about arrays and strings in C. I practised storing multiple valu
 ---
 
 *Building strong programming fundamentals, one day at a time.*
+# Day 6 – C Programming: Advanced Fundamentals
+
+## Overview
+
+Today I learned advanced C programming fundamentals, including structures, unions, storage classes, preprocessor directives, variadic functions, bitwise operators and command-line arguments.
+
+## Topics Covered
+
+### Structures
+
+- Introduction to structures
+- Structure declaration and initialization
+- Accessing structure members using the dot (`.`) operator
+- Array of structures
+- Structures with multiple data members
+
+### Unions
+
+- Introduction to unions
+- Union declaration and initialization
+- Accessing union members
+- Difference between structures and unions
+
+### Storage Classes
+
+- Introduction to storage classes
+- `auto`
+- `register`
+- `static`
+- `extern`
+- Scope and lifetime of variables
+
+### Preprocessor
+
+- Introduction to preprocessor directives
+- `#include`
+- `#define`
+- Macros
+- Conditional compilation
+- `#ifdef`, `#ifndef` and `#endif`
+
+### Variadic Functions
+
+- Introduction to variadic functions
+- `stdarg.h`
+- `va_list`
+- `va_start()`
+- `va_arg()`
+- `va_end()`
+
+### Bitwise Operators
+
+- Bitwise AND (`&`)
+- Bitwise OR (`|`)
+- Bitwise XOR (`^`)
+- Bitwise NOT (`~`)
+- Left shift (`<<`)
+- Right shift (`>>`)
+
+### Command-Line Arguments
+
+- Introduction to command-line arguments
+- `argc` – Argument count
+- `argv` – Argument vector
+- Passing arguments during program execution
+
+## Programs Completed
+
+1. Create a student structure and display student details.
+2. Store and display details of three students using an array of structures.
+3. Demonstrate a union with integer, float and character members.
+4. Demonstrate a static variable inside a function.
+5. Demonstrate local and global variables.
+6. Create a macro to calculate the square of a number.
+7. Create a macro to find the largest of two numbers.
+8. Write a variadic function to calculate the sum of multiple integers.
+9. Demonstrate all six bitwise operators.
+10. Check whether a number is even or odd using bitwise AND.
+11. Display command-line arguments.
+12. Add two numbers passed through command-line arguments.
+
+## Key Learnings
+
+- Structures group different data types under one name.
+- Unions allow multiple members to share memory.
+- Storage classes determine variable scope, lifetime and storage behavior.
+- Preprocessor directives are handled before compilation.
+- Variadic functions accept a variable number of arguments.
+- Bitwise operators perform operations on individual bits.
+- Command-line arguments allow values to be passed when executing a program.
+
+## Practice
+
+- Practised 12 advanced C programs.
+- Used structures and unions.
+- Explored storage classes and macros.
+- Practised variadic functions.
+- Implemented bitwise operations.
+- Worked with command-line arguments.
+- Compiled and tested C programs independently.
+
+## Progress Checklist
+
+- [x] Learned structures and unions.
+- [x] Learned storage classes.
+- [x] Learned preprocessor directives.
+- [x] Learned variadic functions.
+- [x] Learned bitwise operators.
+- [x] Learned command-line arguments.
+- [x] Practised all 12 programs.
+- [x] Revised important concepts.
+- [x] Uploaded programs to GitHub.
+
+## Next Goal
+
+**Day 7 – Pointers and Memory Basics in C**
+
+---
+
+*Strengthening programming fundamentals, one day at a time.*
 
 
