@@ -431,4 +431,105 @@ Today I learned advanced C programming fundamentals, including structures, union
 
 *Strengthening programming fundamentals, one day at a time.*
 
+# Day 7 – C Programming: Pointers and Memory Basics
+
+## Overview
+
+Today I learned pointers and memory management in C, including memory addresses, dereferencing, pointer arithmetic, pointers with arrays and functions, and dynamic memory allocation.
+
+## Topics Covered
+
+### Pointers
+
+- Introduction to pointers
+- Pointer declaration and initialization
+- Memory addresses
+- Address-of operator (`&`)
+- Dereference operator (`*`)
+- Pointer data types
+- Modifying values using pointers
+
+### Pointer Operations
+
+- Pointer arithmetic
+- Increment and decrement
+- Relationship between arrays and pointers
+- Accessing array elements using pointers
+- Pointers and strings
+- Pointer to pointer (`**`)
+
+### Pointers and Functions
+
+- Passing pointers to functions
+- Modifying variables through pointers
+- Call by value vs using pointers
+
+### Memory Management
+
+- NULL pointers
+- Void pointers
+- Dynamic memory allocation
+- `malloc()`
+- `calloc()`
+- `realloc()`
+- `free()`
+
+## Programs Completed
+
+1. Declare and display a basic pointer.
+2. Display the memory addresses of variables.
+3. Demonstrate pointer dereferencing.
+4. Swap two numbers using pointers.
+5. Demonstrate pointer arithmetic.
+6. Access array elements using pointers.
+7. Display a string using a pointer.
+8. Demonstrate a pointer to pointer.
+9. Pass pointers to a function.
+10. Demonstrate a NULL pointer.
+11. Allocate and release memory using `malloc()` and `free()`.
+12. Demonstrate `calloc()` and `realloc()`.
+
+## Key Learnings
+
+- Pointers store memory addresses.
+- The `&` operator obtains a variable's address.
+- The `*` operator accesses the value at an address.
+- Pointer arithmetic helps navigate array elements.
+- Pointers allow functions to modify original variables.
+- Double pointers store the address of another pointer.
+- Dynamic memory allocation allows memory to be allocated during program execution.
+- Allocated memory should be released using `free()`.
+
+## Practice
+
+- Practised 12 pointer programs.
+- Worked with arrays and pointers.
+- Used pointers with functions.
+- Practised pointer arithmetic.
+- Explored dynamic memory allocation.
+- Compiled and tested programs independently.
+
+## Progress Checklist
+
+- [x] Learned pointer fundamentals.
+- [x] Understood memory addresses and dereferencing.
+- [x] Practised pointer arithmetic.
+- [x] Learned arrays and pointers.
+- [x] Practised pointers with functions.
+- [x] Learned pointer to pointer.
+- [x] Understood NULL pointers.
+- [x] Learned dynamic memory allocation.
+- [x] Practised all 12 programs.
+- [x] Revised important concepts.
+- [x] Uploaded programs to GitHub.
+
+## Next Goal
+
+**Day 8 – Recursion and Mixed C Problem-Solving**
+
+---
+
+*Building strong programming fundamentals, one day at a time.*
+
+
 
