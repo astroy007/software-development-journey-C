@@ -531,5 +531,97 @@ Today I learned pointers and memory management in C, including memory addresses,
 
 *Building strong programming fundamentals, one day at a time.*
 
+# Day 8 – C Programming: Recursion and Mixed Problem-Solving
+
+## Overview
+
+Today I learned recursion in C and practised mixed programming problems using functions, arrays, strings and structures.
+
+## Topics Covered
+
+### Recursion
+
+- Introduction to recursion
+- Recursive function calls
+- Base condition
+- Recursive cases
+- Recursion vs iteration
+- Call stack basics
+
+### Recursion Programs
+
+- Factorial using recursion
+- Fibonacci series using recursion
+- Sum of natural numbers using recursion
+- Power of a number using recursion
+- Sum of digits using recursion
+- Reverse a number using recursion
+- GCD using recursion
+
+### Arrays and Strings
+
+- Sum of array elements using recursion
+- String length using recursion
+- Palindrome checking using recursion
+
+### Mixed C Concepts
+
+- Prime number checking using functions
+- Student records using structures
+- Combining functions, arrays and structures
+
+## Programs Completed
+
+1. Calculate factorial using recursion.
+2. Generate Fibonacci series using recursion.
+3. Find the sum of natural numbers using recursion.
+4. Calculate the power of a number using recursion.
+5. Find the sum of digits using recursion.
+6. Reverse a number using recursion.
+7. Find GCD using recursion.
+8. Calculate array element sum using recursion.
+9. Find string length using recursion.
+10. Check whether a string is a palindrome using recursion.
+11. Check whether a number is prime using functions.
+12. Store and display student records using structures.
+
+## Key Learnings
+
+- Recursion is a technique where a function calls itself.
+- A base condition prevents infinite recursive calls.
+- Recursive functions solve problems by breaking them into smaller problems.
+- The call stack manages recursive function calls.
+- Recursion can be used with arrays and strings.
+- Functions help organize reusable code.
+- Structures group related data under one name.
+
+## Practice
+
+- Practised 12 C programs.
+- Implemented different recursive functions.
+- Worked with arrays and strings.
+- Revised functions and structures.
+- Solved mixed programming problems.
+- Compiled and tested programs independently.
+
+## Progress Checklist
+
+- [x] Learned recursion fundamentals.
+- [x] Understood base conditions.
+- [x] Understood recursive function calls.
+- [x] Learned recursion vs iteration.
+- [x] Practised factorial and Fibonacci.
+- [x] Practised recursive array and string programs.
+- [x] Practised all 12 programs.
+- [x] Revised previous C concepts.
+- [x] Uploaded programs to GitHub.
+
+## Next Goal
+
+**Day 9 – Complete C Revision and Coding Assessment**
+
+---
+
+*Building strong programming fundamentals, one day at a time.*
 
 
