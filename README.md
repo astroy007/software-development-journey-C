@@ -624,4 +624,68 @@ Today I learned recursion in C and practised mixed programming problems using fu
 
 *Building strong programming fundamentals, one day at a time.*
 
+# Day 9 – Complete C Revision & Coding Assessment
+
+## Topics Covered
+
+- [x] Revision of variables and data types
+- [x] Revision of conditional statements
+- [x] Revision of loops
+- [x] Revision of functions
+- [x] Revision of arrays and strings
+- [x] Revision of structures and unions
+- [x] Revision of pointers and dynamic memory allocation
+- [x] Revision of recursion
+- [x] Revision of bitwise operators
+
+## Programs Completed
+
+### Number-Based Programs
+
+- [x] Find the largest of three numbers
+- [x] Check whether a number is prime
+- [x] Calculate factorial using a loop
+- [x] Reverse a number
+- [x] Check whether a number is a palindrome
+- [x] Generate the Fibonacci series
+
+### Array and String Programs
+
+- [x] Find the second-largest element in an array
+- [x] Sort an array using bubble sort
+- [x] Find the frequency of array elements
+- [x] Check whether a string is a palindrome
+
+### Pointers and Functions
+
+- [x] Swap two numbers using pointers
+- [x] Calculate factorial using recursion
+
+### Structures and Memory
+
+- [x] Store and display student records using structures
+- [x] Create a dynamic array using `malloc()` and calculate its sum
+
+### Bitwise Operators
+
+- [x] Count the set bits in a number
+
+## Practice
+
+- [x] Attempt all 15 programs independently
+- [x] Test programs with different inputs
+- [x] Fix errors and understand the logic
+- [x] Practise C problems on HackerRank
+- [x] Revise difficult concepts
+
+## GitHub
+
+- [x] Upload all Day 9 programs
+- [x] Upload this README
+- [x] Commit and push changes
+
+## Final Goal
+
+Complete the first phase of C programming fundamentals and build confidence in writing C programs independently.
+
 
